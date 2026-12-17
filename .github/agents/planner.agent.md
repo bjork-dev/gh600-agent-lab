@@ -1,7 +1,7 @@
 ---
 name: planner
 description: Analyzes requirements and produces implementation plans.
-tools: ["search", "read"]
+tools: ["search", "read", "web", "memory", "todo"]
 handoffs:
   - label: Approve and implement
     agent: implementer
