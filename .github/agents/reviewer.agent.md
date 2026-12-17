@@ -5,7 +5,13 @@ tools: ['search', 'read']
 handoffs:
   - label: Address findings
     agent: implementer
-    prompt: Resolve the findings from the code review.
+    prompt: |
+      Resolve the outstanding review findings.
+
+      Do not introduce unrelated changes.
+      Preserve the original acceptance criteria.
+      Execute the required validation again.
+      Report how each finding was resolved.
     send: true
 ---
 

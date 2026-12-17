@@ -5,7 +5,12 @@ tools: ["search", "read"]
 handoffs:
   - label: Approve and implement
     agent: implementer
-    prompt: Implement the approved plan.
+    prompt: |
+      Implement the approved plan from the conversation.
+
+      Preserve all acceptance criteria.
+      Follow the agent communication protocol.
+      Report implementation results and deviations.
     send: true
 ---
 
