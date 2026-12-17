@@ -5,7 +5,13 @@ tools: ["search", "read", "edit", "execute"]
 handoffs:
   - label: Review implementation
     agent: reviewer
-    prompt: Review the implementation against the approved plan.
+    prompt: |
+      Review the implementation against the approved plan.
+
+      Inspect the actual source code changes.
+      Evaluate every acceptance criterion.
+      Do not rely solely on the implementer's report.
+      Follow the agent communication protocol.
     send: true
 ---
 
