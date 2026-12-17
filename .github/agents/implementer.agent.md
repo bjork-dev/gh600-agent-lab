@@ -3,15 +3,14 @@ name: implementer
 description: Implements approved plans and automated tests.
 tools: ["search", "read", "edit", "execute"]
 handoffs:
-  - label: Review implementation
-    agent: reviewer
+  - label: Evaluate implementation
+    agent: evaluator
     prompt: |
-      Review the implementation against the approved plan.
+      Evaluate the implementation against the approved plan.
 
-      Inspect the actual source code changes.
-      Evaluate every acceptance criterion.
-      Do not rely solely on the implementer's report.
-      Follow the agent communication protocol.
+      Execute all mandatory validation checks.
+      Collect objective evidence.
+      Do not modify the implementation.
     send: true
 ---
 
